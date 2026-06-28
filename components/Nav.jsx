@@ -20,6 +20,10 @@ const links = [
     path: "#work",
   },
   {
+    name: "achievements",
+    path: "#achievements",
+  },
+  {
     name: "contact",
     path: "#contact",
   },
@@ -30,7 +34,7 @@ const Nav = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ["home", "services", "resume", "work", "contact"];
+      const sections = ["home", "services", "resume", "work", "achievements", "contact"];
       const scrollPosition = window.scrollY + 100;
 
       for (const section of sections) {

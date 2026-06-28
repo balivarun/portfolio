@@ -1,17 +1,15 @@
-import { JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-
+import "@fontsource/jetbrains-mono/100.css";
+import "@fontsource/jetbrains-mono/200.css";
+import "@fontsource/jetbrains-mono/300.css";
+import "@fontsource/jetbrains-mono/400.css";
+import "@fontsource/jetbrains-mono/500.css";
+import "@fontsource/jetbrains-mono/600.css";
+import "@fontsource/jetbrains-mono/700.css";
+import "@fontsource/jetbrains-mono/800.css";
 
 //components
 import Header from "@/components/Header";
-
-
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800"],
-  variable:'--font-jetbrainsMono'
-});
 
 export const metadata = {
   title: "Portfolio Website",
@@ -21,7 +19,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={jetbrainsMono.variable}>
+      <body className="font-primary">
         <Header/>
         {children}
       </body>

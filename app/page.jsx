@@ -5,6 +5,7 @@ import Photo from "@/components/Photo";
 import ServicesSection from "@/components/ServicesSection";
 import ResumeSection from "@/components/ResumeSection";
 import WorkSection from "@/components/WorkSection";
+import AchievementsSection from "@/components/AchievementsSection";
 import ContactSection from "@/components/ContactSection";
 import AnimatedBackground from "@/components/AnimatedBackground";
 import TypewriterEffect from "@/components/TypewriterEffect";
@@ -51,9 +52,8 @@ solutions.
                 {/* CTA and Social */}
                 <div className="flex flex-col sm:flex-row items-center justify-center xl:justify-start gap-6 pt-4">
                   <a
-                    href="/Varun_Bali_CV.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="/Varun_Resume.pdf"
+                    download="Varun_Resume.pdf"
                   >
                     <Button
                       variant="outline"
@@ -96,6 +96,11 @@ solutions.
       {/* Work Section */}
       <section id="work" className="py-12 relative z-20">
         <WorkSection />
+      </section>
+
+      {/* Achievements Section */}
+      <section id="achievements" className="py-12 relative z-20">
+        <AchievementsSection />
       </section>
 
       {/* Contact Section */}

@@ -6,23 +6,30 @@ import { BsArrowDownRight } from "react-icons/bs";
 const services = [
   {
     num: "01",
-    tittle: "Web Development",
+    tittle: "Full Stack Development",
     description:
-      "Web development involves creating and maintaining websites and web applications. It covers front-end development, which uses HTML, CSS, and JavaScript to build user interfaces, and back-end development, which involves server-side logic with languages like PHP and Python, and databases like MySQL. Full-stack development combines both front-end and back-end skills. Web design focuses on the visual and interactive aspects, ensuring websites are user-friendly and responsive across various devices",
+      "Building end-to-end web applications using React 19 and Next.js 16 on the frontend with Spring Boot on the backend. Experienced in designing responsive, accessible UIs with Tailwind CSS and TypeScript, and wiring them to robust Java REST APIs. Delivered full-stack projects like Civis (civic issue platform) and ShopSphere (e-commerce) with role-based dashboards, real-time data, and concurrent multi-user support.",
     href: "",
   },
   {
     num: "02",
-    tittle: "Database Management",
+    tittle: "RESTful API & Microservices",
     description:
-      "Comprehensive database solutions including design, implementation, optimization, and maintenance. Expertise in both SQL databases (MySQL, PostgreSQL, SQLite) and NoSQL databases (MongoDB, Firebase). Proficient in database modeling, query optimization, indexing strategies, data migration, backup and recovery procedures. Experience with database security, user management, and performance tuning. Skilled in creating efficient database schemas, writing complex queries, stored procedures, and implementing database-driven applications with proper normalization and relationships.",
+      "Designing and building secure, scalable RESTful microservices with Spring Boot and Spring Security. Proficient in JWT-based authentication, fine-grained role-based access control, and third-party integrations such as Razorpay payment gateway with webhook handling and signature verification. Experienced with unit and integration testing using JUnit 5 and Mockito, and familiar with CORS, Gradle, and agile development practices.",
     href: "",
   },
   {
     num: "03",
-    tittle: "Software Development",
+    tittle: "AI & Computer Vision",
     description:
-      "End-to-end software development using modern programming languages and frameworks. Proficient in Python for data analysis, automation, and backend development, Java for enterprise applications and Android development, C++ for system programming and performance-critical applications. Experience with software design patterns, algorithms, data structures, and object-oriented programming principles. Skilled in version control with Git, testing methodologies, debugging, code review processes, and agile development practices. Capable of developing desktop applications, mobile apps, web services, and APIs with clean, maintainable, and scalable code.",
+      "Developing real-time AI-powered systems using Python, OpenCV, and NumPy. Built a hand-gesture recognition pipeline with HSV skin-color detection and contour analysis, classifying four gestures and mapping them to system-level media commands via pynput — achieving sub-100ms response latency through NumPy vectorisation. Experienced with Pandas for data processing and applying computer vision techniques to productivity and automation use cases.",
+    href: "",
+  },
+  {
+    num: "04",
+    tittle: "Database Design",
+    description:
+      "Architecting and managing both relational and NoSQL databases to support complex application workflows. Experienced with PostgreSQL for structured schemas and complaint lifecycle management (Civis), and MongoDB for flexible document storage in high-throughput e-commerce platforms (ShopSphere). Skilled in data modelling, schema design, query optimisation, and integrating databases with Spring Boot and Next.js backends.",
     href: "",
   },
 ];
