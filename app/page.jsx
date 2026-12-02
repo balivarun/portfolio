@@ -52,8 +52,8 @@ solutions.
                 {/* CTA and Social */}
                 <div className="flex flex-col sm:flex-row items-center justify-center xl:justify-start gap-6 pt-4">
                   <a
-                    href="/Varun_Resume.pdf"
-                    download="Varun_Resume.pdf"
+                    href="/Varun_Latest.pdf"
+                    download="Varun_Latest.pdf"
                   >
                     <Button
                       variant="outline"
